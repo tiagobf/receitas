@@ -1,3 +1,3 @@
 # Receitas da Avó
 
-Receitas especiais do meu vovô.
+Abaixo teremos a lista de receitas de minha avó.
